@@ -3349,7 +3349,7 @@ int HWCSession::HandleConnectedDisplays(HWDisplaysInfo *hw_displays_info, bool d
           map_info.disp_type = info.display_type;
           map_info.sdm_id = info.display_id;
           if (send_primary_hotplug_to_sf_) {
-            DLOGI("send_primary_hotplug_to_sf_ client_id = %d ", client_id);
+            DLOGI("send_primary_hotplug_to_sf_ client_id = %" PRIu64 " ", client_id);
             pending_hotplugs.push_back((hwc2_display_t)client_id);
           }
         }
